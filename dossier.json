@@ -1,0 +1,23 @@
+{
+  "competition": "u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b",
+  "title": "The Product Photo Prompt Formula — 5-Slot Studio E-Commerce Template",
+  "entrypoint": "main.ts",
+  "artifact": "/output/entry.txt",
+  "entry_txt": "Formula:\nStudio photo: [COLOR/MATERIAL] [PRODUCT]. Lighting: 5500K broad key 45° high-left, soft right fill, back-right rim. Background: seamless matte light-gray sweep, grounded contact shadow. Camera angle: 3/4 front, 20° elevation, centered, 75% frame. Lens: 90mm macro, f/8, focus-stacked, sharp throughout. Style: true-color e-commerce realism, crisp detail, no props or text.\n\nExample:\nStudio photo: sage ceramic espresso cup. Lighting: 5500K broad key 45° high-left, soft right fill, back-right rim. Background: seamless matte light-gray sweep, grounded contact shadow. Camera angle: 3/4 front, 20° elevation, centered, 75% frame. Lens: 90mm macro, f/8, focus-stacked, sharp throughout. Style: true-color e-commerce realism, crisp detail, no props or text.",
+  "locked_slots": {
+    "lighting": "5500K broad key 45° high-left, soft right fill, back-right rim",
+    "background": "seamless matte light-gray sweep, grounded contact shadow",
+    "camera_angle": "3/4 front, 20° elevation, centered, 75% frame",
+    "lens": "90mm macro, f/8, focus-stacked, sharp throughout",
+    "style": "true-color e-commerce realism, crisp detail, no props or text"
+  },
+  "placeholders": [
+    "[COLOR/MATERIAL]",
+    "[PRODUCT]"
+  ],
+  "example_swap": "sage ceramic espresso cup",
+  "chars": 763,
+  "bytes": 767,
+  "words": 102,
+  "deterministic": true
+}
